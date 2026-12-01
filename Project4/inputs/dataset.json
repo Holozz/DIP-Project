@@ -1,0 +1,1103 @@
+{
+  "annotation_protocol": "Single visually traced approximate polygon of the visible facial region, including eyes, brows, nose, mouth and eyewear; excludes ears, hair, neck, hands and background. Not a skin-only mask and not a benchmark ground truth. Vertices in original input-image pixels; x right, y down from the top left; box xyxy has exclusive right/bottom bounds. No automatic detector or color threshold used for the reference outlines.",
+  "split_protocol": "Eight different persons, one original NASA image each; two calibration portraits/frames and six subject-disjoint test frames. All six test participants belong to the Japanese astronaut sample; do not generalize to all people in Asia. No ethnic classification is performed.",
+  "source_note": "The seven Japanese astronauts are identified in JAXA records. NASA independently documents that Kalpana Chawla was born in India. This is a small educational sample selected by published biographies, not by inferred appearance. All inputs are byte-for-byte copies of the NASA rendition at the recorded URL.",
+  "samples": [
+    {
+      "id": "P01",
+      "path": "inputs/P01.jpg",
+      "split": "calibration",
+      "person": "Koichi Wakata",
+      "scene": "ISS Harmony module; full body and outstretched arms",
+      "width": 853,
+      "height": 1280,
+      "box": [
+        317,
+        243,
+        435,
+        393
+      ],
+      "polygon": [
+        [
+          317,
+          283
+        ],
+        [
+          323,
+          261
+        ],
+        [
+          339,
+          251
+        ],
+        [
+          365,
+          245
+        ],
+        [
+          395,
+          243
+        ],
+        [
+          405,
+          243
+        ],
+        [
+          416,
+          261
+        ],
+        [
+          426,
+          285
+        ],
+        [
+          429,
+          312
+        ],
+        [
+          434,
+          333
+        ],
+        [
+          429,
+          355
+        ],
+        [
+          421,
+          371
+        ],
+        [
+          403,
+          387
+        ],
+        [
+          381,
+          392
+        ],
+        [
+          363,
+          387
+        ],
+        [
+          344,
+          376
+        ],
+        [
+          333,
+          363
+        ],
+        [
+          325,
+          339
+        ],
+        [
+          320,
+          317
+        ]
+      ],
+      "nasa_id": "iss068e023651",
+      "source": "https://images.nasa.gov/details/iss068e023651",
+      "metadata_url": "https://images-api.nasa.gov/search?nasa_id=iss068e023651",
+      "download_url": "https://images-assets.nasa.gov/image/iss068e023651/iss068e023651~medium.jpg",
+      "credit": "NASA/JSC",
+      "license": "NASA Images and Media Usage Guidelines: educational/informational use; credit NASA; no endorsement.",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "biography": "https://humans-in-space.jaxa.jp/en/astronaut/",
+      "sha256": "c9ff32c707a15e15ba2d87b480c5ce61e5368293af3399dbd9640f88271cb43d"
+    },
+    {
+      "id": "P02",
+      "path": "inputs/P02.jpg",
+      "split": "calibration",
+      "person": "Kalpana Chawla",
+      "scene": "Official portrait; orange flight suit and flag",
+      "width": 1024,
+      "height": 1280,
+      "box": [
+        395,
+        275,
+        612,
+        593
+      ],
+      "polygon": [
+        [
+          400,
+          435
+        ],
+        [
+          408,
+          403
+        ],
+        [
+          413,
+          379
+        ],
+        [
+          421,
+          336
+        ],
+        [
+          437,
+          304
+        ],
+        [
+          459,
+          288
+        ],
+        [
+          491,
+          280
+        ],
+        [
+          531,
+          275
+        ],
+        [
+          539,
+          275
+        ],
+        [
+          547,
+          301
+        ],
+        [
+          557,
+          339
+        ],
+        [
+          573,
+          373
+        ],
+        [
+          587,
+          392
+        ],
+        [
+          592,
+          421
+        ],
+        [
+          605,
+          448
+        ],
+        [
+          611,
+          477
+        ],
+        [
+          608,
+          509
+        ],
+        [
+          600,
+          536
+        ],
+        [
+          584,
+          557
+        ],
+        [
+          560,
+          573
+        ],
+        [
+          528,
+          587
+        ],
+        [
+          493,
+          592
+        ],
+        [
+          461,
+          587
+        ],
+        [
+          437,
+          573
+        ],
+        [
+          421,
+          555
+        ],
+        [
+          411,
+          533
+        ],
+        [
+          400,
+          501
+        ],
+        [
+          395,
+          472
+        ],
+        [
+          395,
+          451
+        ]
+      ],
+      "nasa_id": "KSC-02pd1127",
+      "source": "https://images.nasa.gov/details/KSC-02pd1127",
+      "metadata_url": "https://images-api.nasa.gov/search?nasa_id=KSC-02pd1127",
+      "download_url": "https://images-assets.nasa.gov/image/KSC-02pd1127/KSC-02pd1127~medium.jpg",
+      "credit": "NASA/KSC",
+      "license": "NASA Images and Media Usage Guidelines: educational/informational use; credit NASA; no endorsement.",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "biography": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sha256": "cadc64d935bce4f3c4523be59f932e4bab19cf08a9ea7469dafb4959db249321"
+    },
+    {
+      "id": "P03",
+      "path": "inputs/P03.jpg",
+      "split": "test",
+      "person": "Naoko Yamazaki",
+      "scene": "Official portrait; orange suit and helmet",
+      "width": 960,
+      "height": 1280,
+      "box": [
+        373,
+        227,
+        550,
+        414
+      ],
+      "polygon": [
+        [
+          379,
+          272
+        ],
+        [
+          381,
+          245
+        ],
+        [
+          389,
+          235
+        ],
+        [
+          400,
+          237
+        ],
+        [
+          411,
+          227
+        ],
+        [
+          432,
+          229
+        ],
+        [
+          448,
+          235
+        ],
+        [
+          456,
+          240
+        ],
+        [
+          480,
+          240
+        ],
+        [
+          493,
+          232
+        ],
+        [
+          512,
+          227
+        ],
+        [
+          525,
+          235
+        ],
+        [
+          539,
+          256
+        ],
+        [
+          547,
+          280
+        ],
+        [
+          549,
+          312
+        ],
+        [
+          544,
+          344
+        ],
+        [
+          531,
+          376
+        ],
+        [
+          512,
+          397
+        ],
+        [
+          488,
+          411
+        ],
+        [
+          464,
+          413
+        ],
+        [
+          437,
+          408
+        ],
+        [
+          416,
+          395
+        ],
+        [
+          397,
+          371
+        ],
+        [
+          389,
+          347
+        ],
+        [
+          381,
+          320
+        ],
+        [
+          373,
+          296
+        ]
+      ],
+      "nasa_id": "jsc2010e008472",
+      "source": "https://images.nasa.gov/details/jsc2010e008472",
+      "metadata_url": "https://images-api.nasa.gov/search?nasa_id=jsc2010e008472",
+      "download_url": "https://images-assets.nasa.gov/image/jsc2010e008472/jsc2010e008472~medium.jpg",
+      "credit": "NASA/JSC / Robert Markowitz - NASA - JSC",
+      "license": "NASA Images and Media Usage Guidelines: educational/informational use; credit NASA; no endorsement.",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "biography": "https://humans-in-space.jaxa.jp/en/astronaut/",
+      "sha256": "442bf1f6df0a76145127ff352981f3adef9c4d3b174f1c03b4367526896a83d2"
+    },
+    {
+      "id": "P04",
+      "path": "inputs/P04.jpg",
+      "split": "test",
+      "person": "Satoshi Furukawa",
+      "scene": "ISS Kibo module; equipment background",
+      "width": 1280,
+      "height": 853,
+      "box": [
+        733,
+        157,
+        948,
+        462
+      ],
+      "polygon": [
+        [
+          733,
+          264
+        ],
+        [
+          736,
+          237
+        ],
+        [
+          747,
+          208
+        ],
+        [
+          765,
+          184
+        ],
+        [
+          787,
+          165
+        ],
+        [
+          819,
+          157
+        ],
+        [
+          856,
+          160
+        ],
+        [
+          888,
+          165
+        ],
+        [
+          907,
+          179
+        ],
+        [
+          917,
+          200
+        ],
+        [
+          925,
+          227
+        ],
+        [
+          936,
+          243
+        ],
+        [
+          944,
+          272
+        ],
+        [
+          947,
+          307
+        ],
+        [
+          947,
+          349
+        ],
+        [
+          941,
+          387
+        ],
+        [
+          928,
+          411
+        ],
+        [
+          907,
+          429
+        ],
+        [
+          885,
+          445
+        ],
+        [
+          864,
+          456
+        ],
+        [
+          835,
+          461
+        ],
+        [
+          813,
+          456
+        ],
+        [
+          797,
+          445
+        ],
+        [
+          776,
+          424
+        ],
+        [
+          757,
+          408
+        ],
+        [
+          747,
+          389
+        ],
+        [
+          741,
+          360
+        ],
+        [
+          739,
+          325
+        ],
+        [
+          733,
+          299
+        ]
+      ],
+      "nasa_id": "iss070e015767",
+      "source": "https://images.nasa.gov/details/iss070e015767",
+      "metadata_url": "https://images-api.nasa.gov/search?nasa_id=iss070e015767",
+      "download_url": "https://images-assets.nasa.gov/image/iss070e015767/iss070e015767~medium.jpg",
+      "credit": "NASA/JSC",
+      "license": "NASA Images and Media Usage Guidelines: educational/informational use; credit NASA; no endorsement.",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "biography": "https://humans-in-space.jaxa.jp/en/astronaut/",
+      "sha256": "0561b805bafe5b675fed788f7a0a6a5e94773afdeba8d92b539e9534e3de170a"
+    },
+    {
+      "id": "P05",
+      "path": "inputs/P05.jpg",
+      "split": "test",
+      "person": "Akihiko Hoshide",
+      "scene": "ISS; close face by equipment",
+      "width": 1280,
+      "height": 853,
+      "box": [
+        757,
+        389,
+        1049,
+        763
+      ],
+      "polygon": [
+        [
+          763,
+          514
+        ],
+        [
+          776,
+          472
+        ],
+        [
+          789,
+          437
+        ],
+        [
+          811,
+          413
+        ],
+        [
+          837,
+          400
+        ],
+        [
+          872,
+          395
+        ],
+        [
+          899,
+          389
+        ],
+        [
+          928,
+          389
+        ],
+        [
+          960,
+          397
+        ],
+        [
+          987,
+          408
+        ],
+        [
+          1003,
+          426
+        ],
+        [
+          1013,
+          461
+        ],
+        [
+          1024,
+          493
+        ],
+        [
+          1035,
+          520
+        ],
+        [
+          1040,
+          560
+        ],
+        [
+          1045,
+          597
+        ],
+        [
+          1048,
+          624
+        ],
+        [
+          1043,
+          664
+        ],
+        [
+          1032,
+          696
+        ],
+        [
+          1013,
+          722
+        ],
+        [
+          989,
+          738
+        ],
+        [
+          957,
+          752
+        ],
+        [
+          923,
+          760
+        ],
+        [
+          883,
+          762
+        ],
+        [
+          851,
+          752
+        ],
+        [
+          827,
+          738
+        ],
+        [
+          805,
+          714
+        ],
+        [
+          784,
+          688
+        ],
+        [
+          773,
+          661
+        ],
+        [
+          765,
+          634
+        ],
+        [
+          760,
+          608
+        ],
+        [
+          760,
+          576
+        ],
+        [
+          757,
+          549
+        ]
+      ],
+      "nasa_id": "iss065e167804",
+      "source": "https://images.nasa.gov/details/iss065e167804",
+      "metadata_url": "https://images-api.nasa.gov/search?nasa_id=iss065e167804",
+      "download_url": "https://images-assets.nasa.gov/image/iss065e167804/iss065e167804~medium.jpg",
+      "credit": "NASA/JSC",
+      "license": "NASA Images and Media Usage Guidelines: educational/informational use; credit NASA; no endorsement.",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "biography": "https://humans-in-space.jaxa.jp/en/astronaut/",
+      "sha256": "cfa5288695be207deb370781530d74d44b5749681c63a212144b48c0564e2834"
+    },
+    {
+      "id": "P06",
+      "path": "inputs/P06.jpg",
+      "split": "test",
+      "person": "Chiaki Mukai",
+      "scene": "Studio portrait; blue suit in front of flags",
+      "width": 1024,
+      "height": 1280,
+      "box": [
+        371,
+        317,
+        686,
+        726
+      ],
+      "polygon": [
+        [
+          376,
+          480
+        ],
+        [
+          379,
+          427
+        ],
+        [
+          389,
+          403
+        ],
+        [
+          411,
+          376
+        ],
+        [
+          437,
+          347
+        ],
+        [
+          469,
+          323
+        ],
+        [
+          493,
+          317
+        ],
+        [
+          523,
+          320
+        ],
+        [
+          563,
+          320
+        ],
+        [
+          592,
+          325
+        ],
+        [
+          621,
+          333
+        ],
+        [
+          640,
+          349
+        ],
+        [
+          651,
+          371
+        ],
+        [
+          661,
+          403
+        ],
+        [
+          677,
+          429
+        ],
+        [
+          685,
+          456
+        ],
+        [
+          685,
+          483
+        ],
+        [
+          680,
+          512
+        ],
+        [
+          677,
+          541
+        ],
+        [
+          669,
+          576
+        ],
+        [
+          664,
+          613
+        ],
+        [
+          651,
+          645
+        ],
+        [
+          629,
+          672
+        ],
+        [
+          597,
+          696
+        ],
+        [
+          560,
+          717
+        ],
+        [
+          536,
+          725
+        ],
+        [
+          507,
+          723
+        ],
+        [
+          475,
+          715
+        ],
+        [
+          445,
+          699
+        ],
+        [
+          419,
+          675
+        ],
+        [
+          400,
+          659
+        ],
+        [
+          387,
+          635
+        ],
+        [
+          373,
+          603
+        ],
+        [
+          371,
+          576
+        ],
+        [
+          371,
+          547
+        ],
+        [
+          373,
+          515
+        ]
+      ],
+      "nasa_id": "S97-00568",
+      "source": "https://images.nasa.gov/details/S97-00568",
+      "metadata_url": "https://images-api.nasa.gov/search?nasa_id=S97-00568",
+      "download_url": "https://images-assets.nasa.gov/image/S97-00568/S97-00568~medium.jpg",
+      "credit": "NASA/JSC",
+      "license": "NASA Images and Media Usage Guidelines: educational/informational use; credit NASA; no endorsement.",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "biography": "https://humans-in-space.jaxa.jp/en/astronaut/",
+      "sha256": "12d1fe340d700a2349b24db7b85b68a9c0e798e88502f52917e39c10df6bb991"
+    },
+    {
+      "id": "P07",
+      "path": "inputs/P07.jpg",
+      "split": "test",
+      "person": "Kimiya Yui",
+      "scene": "ISS; visible thumbs-up and second hand",
+      "width": 1280,
+      "height": 853,
+      "box": [
+        528,
+        216,
+        676,
+        412
+      ],
+      "polygon": [
+        [
+          531,
+          293
+        ],
+        [
+          536,
+          264
+        ],
+        [
+          544,
+          237
+        ],
+        [
+          555,
+          224
+        ],
+        [
+          573,
+          216
+        ],
+        [
+          595,
+          219
+        ],
+        [
+          619,
+          224
+        ],
+        [
+          637,
+          224
+        ],
+        [
+          656,
+          232
+        ],
+        [
+          664,
+          251
+        ],
+        [
+          672,
+          277
+        ],
+        [
+          675,
+          304
+        ],
+        [
+          669,
+          331
+        ],
+        [
+          664,
+          355
+        ],
+        [
+          653,
+          379
+        ],
+        [
+          635,
+          397
+        ],
+        [
+          613,
+          408
+        ],
+        [
+          597,
+          411
+        ],
+        [
+          579,
+          405
+        ],
+        [
+          563,
+          395
+        ],
+        [
+          544,
+          373
+        ],
+        [
+          536,
+          357
+        ],
+        [
+          531,
+          336
+        ],
+        [
+          528,
+          312
+        ]
+      ],
+      "nasa_id": "iss073e0602989",
+      "source": "https://images.nasa.gov/details/iss073e0602989",
+      "metadata_url": "https://images-api.nasa.gov/search?nasa_id=iss073e0602989",
+      "download_url": "https://images-assets.nasa.gov/image/iss073e0602989/iss073e0602989~medium.jpg",
+      "credit": "NASA/JSC",
+      "license": "NASA Images and Media Usage Guidelines: educational/informational use; credit NASA; no endorsement.",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "biography": "https://humans-in-space.jaxa.jp/en/astronaut/",
+      "sha256": "8592752314f24cef59300525cdc2b48b83c66d32347f809fd99183e46d19ca9e"
+    },
+    {
+      "id": "P08",
+      "path": "inputs/P08.jpg",
+      "split": "test",
+      "person": "Soichi Noguchi",
+      "scene": "Studio portrait in white EVA suit",
+      "width": 1024,
+      "height": 1280,
+      "box": [
+        477,
+        101,
+        652,
+        356
+      ],
+      "polygon": [
+        [
+          477,
+          219
+        ],
+        [
+          480,
+          173
+        ],
+        [
+          488,
+          147
+        ],
+        [
+          501,
+          123
+        ],
+        [
+          525,
+          107
+        ],
+        [
+          549,
+          101
+        ],
+        [
+          576,
+          101
+        ],
+        [
+          592,
+          101
+        ],
+        [
+          616,
+          120
+        ],
+        [
+          629,
+          144
+        ],
+        [
+          637,
+          173
+        ],
+        [
+          645,
+          203
+        ],
+        [
+          651,
+          235
+        ],
+        [
+          651,
+          267
+        ],
+        [
+          643,
+          291
+        ],
+        [
+          632,
+          312
+        ],
+        [
+          619,
+          331
+        ],
+        [
+          595,
+          347
+        ],
+        [
+          568,
+          355
+        ],
+        [
+          544,
+          355
+        ],
+        [
+          520,
+          347
+        ],
+        [
+          501,
+          331
+        ],
+        [
+          488,
+          309
+        ],
+        [
+          483,
+          285
+        ],
+        [
+          477,
+          261
+        ],
+        [
+          477,
+          240
+        ]
+      ],
+      "nasa_id": "jsc2016e096719",
+      "source": "https://images.nasa.gov/details/jsc2016e096719",
+      "metadata_url": "https://images-api.nasa.gov/search?nasa_id=jsc2016e096719",
+      "download_url": "https://images-assets.nasa.gov/image/jsc2016e096719/jsc2016e096719~medium.jpg",
+      "credit": "NASA/JSC / Robert Markowitz - NASA - Johnso",
+      "license": "NASA Images and Media Usage Guidelines: educational/informational use; credit NASA; no endorsement.",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "biography": "https://humans-in-space.jaxa.jp/en/astronaut/",
+      "sha256": "a6dc6675c67d7dfc5cdf04ce3ea98cb8312cd24946a214b3f17c9c204a6154d9"
+    }
+  ]
+}

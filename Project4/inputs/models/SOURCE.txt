@@ -1,0 +1,15 @@
+lbpcascade_frontalface_opencv.xml
+
+OpenCV 预训练的正面人脸 LBP 级联，用途仅为定位候选窗口。该模型不识别身份、
+国籍或族群；肤色掩膜由 project4.py 的颜色规则生成。
+
+本包保留了 scikit-image 0.26.0 的 skimage/data/lbpcascade_frontalface_opencv.xml
+原始文件。对应发行包提供的许可证保存在 scikit-image-LICENSE.txt。
+模型文件 SHA-256：03097789a3dcbb0e40d20b9ef82537dbc3b670b6a7f2268d735470f22e003a91
+scikit-image 的原始来源说明：
+https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.lbp_frontal_face_cascade_filename
+OpenCV 模型仓库：
+https://github.com/opencv/opencv/tree/master/data/lbpcascades
+
+无需安装上述两个库。本项目自行读取 XML，用积分图计算多块 LBP，并按其中
+20 级决策规则筛选窗口。没有重新训练或改动模型参数。
